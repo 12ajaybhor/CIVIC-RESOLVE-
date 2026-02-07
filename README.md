@@ -91,6 +91,12 @@ Want to spin this up on your own machine? Awesome! Here is how to get everything
     ./mvnw spring-boot:run
     ```
 
+4.  **Launch the App:**
+    ```bash
+    npm run dev
+    ```
+    Open [http://localhost:5173](http://localhost:5173) to view it in your browser.
+
 ### 2. Setting up the Frontend 🖥️
 
 1.  **Navigate to the frontend folder:**
